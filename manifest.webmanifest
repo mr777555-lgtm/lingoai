@@ -1,0 +1,28 @@
+{
+  "id": "./",
+  "name": "LingoAI — اتعلم إنجليزي بذكاء",
+  "short_name": "LingoAI",
+  "description": "تطبيق متكامل لتعلم اللغة الإنجليزية للناطقين بالعربية: من A1 إلى C1، دروس تفاعلية، قصص، اختبارات وشهادات.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "any",
+  "background_color": "#F4F5FB",
+  "theme_color": "#6C5CE7",
+  "categories": ["education", "productivity"],
+  "prefer_related_applications": false,
+  "icons": [
+    { "src": "./icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "./icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "المراجعة الذكية", "short_name": "مراجعة", "url": "./#/review", "icons": [{ "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png" }] },
+    { "name": "دفتر كلماتي", "short_name": "كلماتي", "url": "./#/words", "icons": [{ "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png" }] },
+    { "name": "المكتبة (قصص واختبارات)", "short_name": "المكتبة", "url": "./#/library", "icons": [{ "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png" }] }
+  ]
+}
