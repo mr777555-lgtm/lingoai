@@ -1,0 +1,11 @@
+{
+  "name": "lingo-ai",
+  "version": "1.2.0",
+  "description": "LingoAI — تطبيق احترافي لتعلم اللغة الإنجليزية للناطقين بالعربية (ديسكتوب + ويب PWA للجوال، أوفلاين، A1→C1، قصص، اختبارات وشهادات، مشاركة)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node scripts/selftest.js"
+  },
+  "private": true
+}

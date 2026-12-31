@@ -1,0 +1,14 @@
+# LingoAI — files that must never be published
+# Personal progress, server pid/log files (created at runtime)
+state/
+*.log
+*.pid
+
+# Build artifacts (regenerate with scripts/pack-web.ps1)
+dist/
+
+# OS / editor junk
+Thumbs.db
+Desktop.ini
+.DS_Store
+node_modules/
